@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#1A1A2E">
+    android:background="#CDDC39">
     <!-- Toolbar -->
+    <!-- RecyclerView for movies -->
     <TextView
         android:id="@+id/toolbarTitle"
         android:layout_width="match_parent"
         android:layout_height="108dp"
-        android:background="#16213E"
+        android:background="#A2AFD0"
         android:gravity="center"
-        android:text="Movie Database"
-        android:textColor="#E94560"
+        android:text="@string/movie_database"
+        android:textColor="#040404"
         android:textSize="20sp"
         android:textStyle="bold" />
-    <!-- RecyclerView for movies -->
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/movieRecyclerView"
         android:layout_width="match_parent"

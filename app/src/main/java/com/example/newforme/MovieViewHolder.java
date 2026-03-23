@@ -41,7 +41,6 @@ public class MovieViewHolder extends RecyclerView.ViewHolder{
         // Set genre
         genreTextView.setText(movie.getGenre());
 
-        // 修复：统一使用占位图（实际项目中可扩展为加载真实图片）
         posterImageView.setBackgroundResource(R.drawable.placeholder_poster);
     }
 }
