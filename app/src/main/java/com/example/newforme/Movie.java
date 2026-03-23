@@ -1,5 +1,7 @@
 package com.example.newforme;
 
+import androidx.annotation.NonNull;
+
 /**
  * Movie model class representing a movie entity.
  * Contains proper validation for all fields.
@@ -9,6 +11,7 @@ public class Movie {
     private Integer year;
     private String genre;
     private String posterResource;
+
     /**
      * Constructor with validation
      * @param title Movie title (required, cannot be null or empty)
@@ -22,6 +25,7 @@ public class Movie {
         setGenre(genre);
         setPosterResource(posterResource);
     }
+
     // Title validation: required field
     public void setTitle(String title){
         if (title == null || title.trim().isEmpty()) {
@@ -29,9 +33,11 @@ public class Movie {
         }
         this.title = title.trim();
     }
+
     public String getTitle(){
         return title;
     }
+
     // Year validation: must be reasonable year
     public void setYear(Integer year){
         if (year == null) {
@@ -43,9 +49,11 @@ public class Movie {
         }
         this.year = year;
     }
+
     public Integer getYear(){
         return year;
     }
+
     public void setGenre(String genre){
         if (genre == null || genre.trim().isEmpty()) {
             this.genre = "Unknown";
@@ -53,9 +61,11 @@ public class Movie {
             this.genre = genre.trim();
         }
     }
+
     public String getGenre(){
         return genre;
     }
+
     public void setPosterResource(String posterResource) {
         if (posterResource == null || posterResource.trim().isEmpty()) {
             this.posterResource = null;
@@ -63,9 +73,12 @@ public class Movie {
             this.posterResource = posterResource.trim();
         }
     }
+
     public String getPosterResource(){
         return posterResource;
     }
+
+    @NonNull
     @Override
     public String toString() {
         return "Movie{" +
